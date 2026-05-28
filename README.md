@@ -1,5 +1,7 @@
 # Smart Home Automation
 
+WEBSITE: https://srijankasula-del.github.io/Smart-Home-Automation-/
+
 Interactive physics project demonstrating:
 - AND Gate
 - OR Gate
